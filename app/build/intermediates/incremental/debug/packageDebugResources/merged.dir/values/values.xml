@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#0B0F17</color>
+    <string name="app_name">Karaokê Pro</string>
+    <style name="Theme.KaraokePro" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#FF0B0F17</item>
+        <item name="android:navigationBarColor">#FF0B0F17</item>
+        <item name="android:windowBackground">#FF0B0F17</item>
+    </style>
+</resources>

@@ -1,0 +1,2 @@
+-keep class com.karaokepro.app.data.local.** { *; }
+-keep class com.karaokepro.app.domain.model.** { *; }

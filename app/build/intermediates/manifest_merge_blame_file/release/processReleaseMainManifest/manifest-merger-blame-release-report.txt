@@ -1,0 +1,193 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.karaokepro.app"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <!-- Modern Android storage & media permissions (offline local files only, no INTERNET needed) -->
+12    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+12-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:5:5-75
+12-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:5:22-72
+13    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+13-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:6:5-75
+13-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:6:22-72
+14    <uses-permission
+14-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:7:5-9:38
+15        android:name="android.permission.READ_EXTERNAL_STORAGE"
+15-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:8:9-64
+16        android:maxSdkVersion="32" />
+16-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:9:9-35
+17    <uses-permission
+17-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:10:5-12:38
+18        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+18-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:11:9-65
+19        android:maxSdkVersion="29" />
+19-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:12:9-35
+20    <uses-permission android:name="android.permission.WAKE_LOCK" />
+20-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:13:5-68
+20-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:13:22-65
+21    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+21-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:14:5-77
+21-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:14:22-74
+22    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+22-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:15:5-92
+22-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:15:22-89
+23    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+23-->[androidx.media3:media3-common:1.5.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\95fedff3d0b8205a6518feab4dea0836\transformed\media3-common-1.5.1\AndroidManifest.xml:22:5-79
+23-->[androidx.media3:media3-common:1.5.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\95fedff3d0b8205a6518feab4dea0836\transformed\media3-common-1.5.1\AndroidManifest.xml:22:22-76
+24
+25    <permission
+25-->[androidx.core:core:1.15.0] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\2b9551e76742f7a2b0de2ff6fbef318c\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+26        android:name="com.karaokepro.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+26-->[androidx.core:core:1.15.0] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\2b9551e76742f7a2b0de2ff6fbef318c\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+27        android:protectionLevel="signature" />
+27-->[androidx.core:core:1.15.0] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\2b9551e76742f7a2b0de2ff6fbef318c\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+28
+29    <uses-permission android:name="com.karaokepro.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+29-->[androidx.core:core:1.15.0] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\2b9551e76742f7a2b0de2ff6fbef318c\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+29-->[androidx.core:core:1.15.0] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\2b9551e76742f7a2b0de2ff6fbef318c\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+30
+31    <application
+31-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:17:5-50:19
+32        android:name="com.karaokepro.app.KaraokeApplication"
+32-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:18:9-43
+33        android:allowBackup="true"
+33-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:19:9-35
+34        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+34-->[androidx.core:core:1.15.0] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\2b9551e76742f7a2b0de2ff6fbef318c\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+35        android:extractNativeLibs="false"
+36        android:icon="@mipmap/ic_launcher"
+36-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:20:9-43
+37        android:label="@string/app_name"
+37-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:21:9-41
+38        android:requestLegacyExternalStorage="true"
+38-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:22:9-52
+39        android:roundIcon="@mipmap/ic_launcher"
+39-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:23:9-48
+40        android:supportsRtl="true"
+40-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:24:9-35
+41        android:theme="@style/Theme.KaraokePro" >
+41-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:25:9-48
+42        <activity
+42-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:27:9-38:20
+43            android:name="com.karaokepro.app.MainActivity"
+43-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:28:13-41
+44            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|keyboard|navigation"
+44-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:29:13-126
+45            android:exported="true"
+45-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:30:13-36
+46            android:launchMode="singleTop"
+46-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:31:13-43
+47            android:screenOrientation="unspecified"
+47-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:32:13-52
+48            android:windowSoftInputMode="adjustResize" >
+48-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:33:13-55
+49            <intent-filter>
+49-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:34:13-37:29
+50                <action android:name="android.intent.action.MAIN" />
+50-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:35:17-69
+50-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:35:25-66
+51
+52                <category android:name="android.intent.category.LAUNCHER" />
+52-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:36:17-77
+52-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:36:27-74
+53            </intent-filter>
+54        </activity>
+55
+56        <provider
+57            android:name="androidx.core.content.FileProvider"
+57-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:41:13-62
+58            android:authorities="com.karaokepro.app.fileprovider"
+58-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:42:13-64
+59            android:exported="false"
+59-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:43:13-37
+60            android:grantUriPermissions="true" >
+60-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:44:13-47
+61            <meta-data
+61-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:45:13-47:54
+62                android:name="android.support.FILE_PROVIDER_PATHS"
+62-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:46:17-67
+63                android:resource="@xml/file_paths" />
+63-->C:\Users\Fernando\Documents\app_karaoke\app\src\main\AndroidManifest.xml:47:17-51
+64        </provider>
+65        <provider
+65-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\1c51f014b26f5c22feb9260b4a1b3442\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+66            android:name="androidx.startup.InitializationProvider"
+66-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\1c51f014b26f5c22feb9260b4a1b3442\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+67            android:authorities="com.karaokepro.app.androidx-startup"
+67-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\1c51f014b26f5c22feb9260b4a1b3442\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+68            android:exported="false" >
+68-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\1c51f014b26f5c22feb9260b4a1b3442\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+69            <meta-data
+69-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\1c51f014b26f5c22feb9260b4a1b3442\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+70                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+70-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\1c51f014b26f5c22feb9260b4a1b3442\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+71                android:value="androidx.startup" />
+71-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\1c51f014b26f5c22feb9260b4a1b3442\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+72            <meta-data
+72-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\370ec0f76287c632dff1c00c3022b005\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+73                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+73-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\370ec0f76287c632dff1c00c3022b005\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+74                android:value="androidx.startup" />
+74-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\370ec0f76287c632dff1c00c3022b005\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+75            <meta-data
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+76                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+77                android:value="androidx.startup" />
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+78        </provider>
+79
+80        <service
+80-->[androidx.room:room-runtime:2.6.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\d6108a2e925f6af7266c5136a21c84b4\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+81            android:name="androidx.room.MultiInstanceInvalidationService"
+81-->[androidx.room:room-runtime:2.6.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\d6108a2e925f6af7266c5136a21c84b4\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+82            android:directBootAware="true"
+82-->[androidx.room:room-runtime:2.6.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\d6108a2e925f6af7266c5136a21c84b4\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+83            android:exported="false" />
+83-->[androidx.room:room-runtime:2.6.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\d6108a2e925f6af7266c5136a21c84b4\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+84
+85        <receiver
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+86            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+87            android:directBootAware="false"
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+88            android:enabled="true"
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+89            android:exported="true"
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+90            android:permission="android.permission.DUMP" >
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+92                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+93            </intent-filter>
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+95                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+96            </intent-filter>
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+98                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+99            </intent-filter>
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+101                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Fernando\.gradle\caches\8.11.1\transforms\ab057da44233102028903a2854e82a54\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+102            </intent-filter>
+103        </receiver>
+104    </application>
+105
+106</manifest>

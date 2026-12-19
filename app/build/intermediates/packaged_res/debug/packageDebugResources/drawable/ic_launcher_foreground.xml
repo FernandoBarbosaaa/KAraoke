@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#0B0F17"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Outer golden stage ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,18a36,36 0 1,0 0,72a36,36 0 1,0 0,-72"
+        android:strokeWidth="3"
+        android:strokeColor="#F59E0B" />
+    <!-- Microphone head -->
+    <path
+        android:fillColor="#06B6D4"
+        android:pathData="M54,28c-6.63,0 -12,5.37 -12,12v12c0,6.63 5.37,12 12,12s12,-5.37 12,-12V40c0,-6.63 -5.37,-12 -12,-12z" />
+    <!-- Mic grille stripes -->
+    <path
+        android:fillColor="#0B0F17"
+        android:pathData="M45,39h18v2.5H45zM45,45h18v2.5H45zM45,51h18v2.5H45z" />
+    <!-- Mic arc & stand -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36,50c0,9.94 8.06,18 18,18s18,-8.06 18,-18"
+        android:strokeWidth="4"
+        android:strokeColor="#F59E0B"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M52,68h4v12h-4zM42,78h24v4H42z" />
+</vector>
